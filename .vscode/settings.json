@@ -1,0 +1,7 @@
+{
+  "peacock.color": "#55002a",
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#55002a",
+    "titleBar.inactiveBackground":"#55002a",
+  }
+}
